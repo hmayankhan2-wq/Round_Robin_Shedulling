@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Round Robin CPU Scheduler - Animated Explainer</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 class="title glow-text">CPU Scheduling Visualization</h1>
+            <div class="quantum-display glow-text">Quantum = 2 units</div>
+        </header>
+
+        <main>
+            <!-- CPU Visualization Area -->
+            <section class="cpu-section">
+                <div class="cpu-container">
+                    <div class="cpu-core">
+                        <div class="cpu-label">CPU</div>
+                        <div id="current-process" class="current-process">
+                            <!-- Active process will be displayed here -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Process Queue -->
+                <div class="process-queue">
+                    <div class="queue-label">Ready Queue</div>
+                    <div class="queue-container">
+                        <div id="process-p1" class="process process-1">P1</div>
+                        <div id="process-p2" class="process process-2">P2</div>
+                        <div id="process-p3" class="process process-3">P3</div>
+                        <div id="process-p4" class="process process-4">P4</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Gantt Chart Section -->
+            <section class="gantt-section">
+                <h2 class="section-title glow-text">Dynamic Gantt Chart</h2>
+                <div class="gantt-container">
+                    <div class="gantt-timeline">
+                        <div class="time-axis">
+                            <!-- Time markers will be generated dynamically -->
+                        </div>
+                        <div class="gantt-bars">
+                            <!-- Process execution bars will be added dynamically -->
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Control Panel -->
+            <div class="control-panel">
+                <button id="start-btn" class="control-btn glow-btn">Start Animation</button>
+                <button id="reset-btn" class="control-btn glow-btn">Reset</button>
+                <div class="speed-control">
+                    <label for="speed-slider">Animation Speed:</label>
+                    <input type="range" id="speed-slider" min="0.5" max="3" value="1" step="0.1">
+                </div>
+            </div>
+        </main>
+
+        <!-- Final Caption (initially hidden) -->
+        <div id="final-caption" class="final-caption neon-text hidden">
+            Round Robin — Fairness Through Time Slicing
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
